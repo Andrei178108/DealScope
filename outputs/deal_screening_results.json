@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T16:37:53.514778+00:00",
-  "next_refresh_due": "2026-12-02T16:37:53.514778+00:00",
+  "generated_at": "2026-11-30T20:38:42.007177+00:00",
+  "next_refresh_due": "2026-12-03T20:38:42.007177+00:00",
   "companies": [
     {
       "company": "Perdoceo Education Corporation",
@@ -92,15 +92,11 @@
           },
           {
             "year": "2026",
-            "close": 28.17
+            "close": 27.73
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 77.9
-        },
         {
           "date": "2026-10-02",
           "score": 77.8
@@ -336,6 +332,10 @@
         {
           "date": "2026-11-29",
           "score": 79.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 79.1
         }
       ],
       "sensitivity": {
@@ -428,7 +428,7 @@
         "prob_irr_above_15pct": 0.995,
         "prob_irr_above_20pct": 0.96,
         "prob_loss": 0.0,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 1.0,
         "histogram": {
           "bin_edges": [
@@ -556,15 +556,11 @@
           },
           {
             "year": "2026",
-            "close": 178.64
+            "close": 191.26
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 43.2
-        },
         {
           "date": "2026-10-02",
           "score": 43.1
@@ -800,6 +796,10 @@
         {
           "date": "2026-11-29",
           "score": 71.5
+        },
+        {
+          "date": "2026-11-30",
+          "score": 71.5
         }
       ],
       "sensitivity": {
@@ -892,7 +892,7 @@
         "prob_irr_above_15pct": 0.894,
         "prob_irr_above_20pct": 0.785,
         "prob_loss": 0.004,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.989,
         "histogram": {
           "bin_edges": [
@@ -1020,15 +1020,11 @@
           },
           {
             "year": "2026",
-            "close": 105.83
+            "close": 105.41
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 61.5
-        },
         {
           "date": "2026-10-02",
           "score": 61.7
@@ -1264,6 +1260,10 @@
         {
           "date": "2026-11-29",
           "score": 66.4
+        },
+        {
+          "date": "2026-11-30",
+          "score": 66.4
         }
       ],
       "sensitivity": {
@@ -1356,7 +1356,7 @@
         "prob_irr_above_15pct": 0.86,
         "prob_irr_above_20pct": 0.736,
         "prob_loss": 0.009,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.982,
         "histogram": {
           "bin_edges": [
@@ -1483,15 +1483,11 @@
           },
           {
             "year": "2026",
-            "close": 54.12
+            "close": 50.85
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 62.2
-        },
         {
           "date": "2026-10-02",
           "score": 62.1
@@ -1727,6 +1723,10 @@
         {
           "date": "2026-11-29",
           "score": 63.7
+        },
+        {
+          "date": "2026-11-30",
+          "score": 63.7
         }
       ],
       "sensitivity": {
@@ -1819,7 +1819,7 @@
         "prob_irr_above_15pct": 0.89,
         "prob_irr_above_20pct": 0.655,
         "prob_loss": 0.0,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.999,
         "histogram": {
           "bin_edges": [
@@ -1944,15 +1944,11 @@
           },
           {
             "year": "2026",
-            "close": 26.75
+            "close": 27.13
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 60.3
-        },
         {
           "date": "2026-10-02",
           "score": 59.8
@@ -2188,6 +2184,10 @@
         {
           "date": "2026-11-29",
           "score": 62.8
+        },
+        {
+          "date": "2026-11-30",
+          "score": 62.8
         }
       ],
       "sensitivity": {
@@ -2280,7 +2280,7 @@
         "prob_irr_above_15pct": 0.829,
         "prob_irr_above_20pct": 0.494,
         "prob_loss": 0.0,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 1.0,
         "histogram": {
           "bin_edges": [
@@ -2407,7 +2407,7 @@
           },
           {
             "year": "2026",
-            "close": 194.7
+            "close": 200.93
           }
         ]
       },
@@ -2583,6 +2583,10 @@
         {
           "date": "2026-11-29",
           "score": 62.7
+        },
+        {
+          "date": "2026-11-30",
+          "score": 62.7
         }
       ],
       "sensitivity": {
@@ -2675,7 +2679,7 @@
         "prob_irr_above_15pct": 0.801,
         "prob_irr_above_20pct": 0.651,
         "prob_loss": 0.017,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.966,
         "histogram": {
           "bin_edges": [
@@ -2800,15 +2804,11 @@
           },
           {
             "year": "2026",
-            "close": 140.01
+            "close": 143.6
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 62.0
-        },
         {
           "date": "2026-10-02",
           "score": 62.4
@@ -3044,6 +3044,10 @@
         {
           "date": "2026-11-29",
           "score": 61.7
+        },
+        {
+          "date": "2026-11-30",
+          "score": 61.7
         }
       ],
       "sensitivity": {
@@ -3136,8 +3140,8 @@
         "prob_irr_above_15pct": 0.848,
         "prob_irr_above_20pct": 0.72,
         "prob_loss": 0.011,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.979,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.98,
         "histogram": {
           "bin_edges": [
             -0.209,
@@ -3264,15 +3268,11 @@
           },
           {
             "year": "2026",
-            "close": 193.37
+            "close": 188.98
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 49.6
-        },
         {
           "date": "2026-10-02",
           "score": 50.0
@@ -3508,6 +3508,10 @@
         {
           "date": "2026-11-29",
           "score": 61.6
+        },
+        {
+          "date": "2026-11-30",
+          "score": 61.6
         }
       ],
       "sensitivity": {
@@ -3600,7 +3604,7 @@
         "prob_irr_above_15pct": 0.82,
         "prob_irr_above_20pct": 0.683,
         "prob_loss": 0.016,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.969,
         "histogram": {
           "bin_edges": [
@@ -3725,15 +3729,11 @@
           },
           {
             "year": "2026",
-            "close": 26.25
+            "close": 26.32
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-09-26",
-          "score": 65.0
-        },
         {
           "date": "2026-09-27",
           "score": 65.0
@@ -3969,6 +3969,10 @@
         {
           "date": "2026-11-29",
           "score": 60.8
+        },
+        {
+          "date": "2026-11-30",
+          "score": 60.8
         }
       ],
       "sensitivity": {
@@ -4061,7 +4065,7 @@
         "prob_irr_above_15pct": 0.828,
         "prob_irr_above_20pct": 0.687,
         "prob_loss": 0.013,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.975,
         "histogram": {
           "bin_edges": [
@@ -4189,15 +4193,11 @@
           },
           {
             "year": "2026",
-            "close": 28.44
+            "close": 28.06
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 60.6
-        },
         {
           "date": "2026-10-02",
           "score": 60.5
@@ -4433,6 +4433,10 @@
         {
           "date": "2026-11-29",
           "score": 60.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 60.1
         }
       ],
       "sensitivity": {
@@ -4525,7 +4529,7 @@
         "prob_irr_above_15pct": 0.861,
         "prob_irr_above_20pct": 0.646,
         "prob_loss": 0.001,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.995,
         "histogram": {
           "bin_edges": [
@@ -4650,15 +4654,11 @@
           },
           {
             "year": "2026",
-            "close": 17.13
+            "close": 17.39
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 59.3
-        },
         {
           "date": "2026-10-02",
           "score": 59.2
@@ -4894,6 +4894,10 @@
         {
           "date": "2026-11-29",
           "score": 59.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 59.3
         }
       ],
       "sensitivity": null,
@@ -4908,7 +4912,7 @@
         "prob_irr_above_15pct": 0.67,
         "prob_irr_above_20pct": 0.351,
         "prob_loss": 0.004,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.986,
         "histogram": {
           "bin_edges": [
@@ -5038,15 +5042,11 @@
           },
           {
             "year": "2026",
-            "close": 20.26
+            "close": 20.06
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 59.6
-        },
         {
           "date": "2026-10-02",
           "score": 59.6
@@ -5282,6 +5282,10 @@
         {
           "date": "2026-11-29",
           "score": 59.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 59.1
         }
       ],
       "sensitivity": null,
@@ -5296,7 +5300,7 @@
         "prob_irr_above_15pct": 0.417,
         "prob_irr_above_20pct": 0.162,
         "prob_loss": 0.021,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.936,
         "histogram": {
           "bin_edges": [
@@ -5421,15 +5425,11 @@
           },
           {
             "year": "2026",
-            "close": 56.98
+            "close": 55.8
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 59.1
-        },
         {
           "date": "2026-10-02",
           "score": 59.1
@@ -5665,6 +5665,10 @@
         {
           "date": "2026-11-29",
           "score": 58.5
+        },
+        {
+          "date": "2026-11-30",
+          "score": 58.5
         }
       ],
       "sensitivity": null,
@@ -5679,7 +5683,7 @@
         "prob_irr_above_15pct": 0.77,
         "prob_irr_above_20pct": 0.571,
         "prob_loss": 0.011,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.974,
         "histogram": {
           "bin_edges": [
@@ -5807,15 +5811,11 @@
           },
           {
             "year": "2026",
-            "close": 76.56
+            "close": 76.51
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 54.0
-        },
         {
           "date": "2026-10-02",
           "score": 54.1
@@ -6051,6 +6051,10 @@
         {
           "date": "2026-11-29",
           "score": 58.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 58.3
         }
       ],
       "sensitivity": null,
@@ -6065,7 +6069,7 @@
         "prob_irr_above_15pct": 0.758,
         "prob_irr_above_20pct": 0.555,
         "prob_loss": 0.012,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.971,
         "histogram": {
           "bin_edges": [
@@ -6193,15 +6197,11 @@
           },
           {
             "year": "2026",
-            "close": 59.09
+            "close": 57.9
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 64.3
-        },
         {
           "date": "2026-10-02",
           "score": 65.4
@@ -6437,6 +6437,10 @@
         {
           "date": "2026-11-29",
           "score": 56.2
+        },
+        {
+          "date": "2026-11-30",
+          "score": 56.2
         }
       ],
       "sensitivity": null,
@@ -6451,7 +6455,7 @@
         "prob_irr_above_15pct": 0.861,
         "prob_irr_above_20pct": 0.737,
         "prob_loss": 0.008,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.982,
         "histogram": {
           "bin_edges": [
@@ -6579,15 +6583,11 @@
           },
           {
             "year": "2026",
-            "close": 312.46
+            "close": 313.48
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 45.2
-        },
         {
           "date": "2026-10-02",
           "score": 45.2
@@ -6823,6 +6823,10 @@
         {
           "date": "2026-11-29",
           "score": 55.4
+        },
+        {
+          "date": "2026-11-30",
+          "score": 55.4
         }
       ],
       "sensitivity": null,
@@ -6837,7 +6841,7 @@
         "prob_irr_above_15pct": 0.805,
         "prob_irr_above_20pct": 0.658,
         "prob_loss": 0.017,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.966,
         "histogram": {
           "bin_edges": [
@@ -6965,15 +6969,11 @@
           },
           {
             "year": "2026",
-            "close": 15.07
+            "close": 15.25
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 58.6
-        },
         {
           "date": "2026-10-02",
           "score": 58.8
@@ -7209,6 +7209,10 @@
         {
           "date": "2026-11-29",
           "score": 55.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 55.1
         }
       ],
       "sensitivity": null,
@@ -7223,7 +7227,7 @@
         "prob_irr_above_15pct": 0.727,
         "prob_irr_above_20pct": 0.527,
         "prob_loss": 0.02,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.956,
         "histogram": {
           "bin_edges": [
@@ -7353,15 +7357,11 @@
           },
           {
             "year": "2026",
-            "close": 10.65
+            "close": 10.62
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 59.9
-        },
         {
           "date": "2026-10-02",
           "score": 59.7
@@ -7597,6 +7597,10 @@
         {
           "date": "2026-11-29",
           "score": 54.9
+        },
+        {
+          "date": "2026-11-30",
+          "score": 54.9
         }
       ],
       "sensitivity": null,
@@ -7611,7 +7615,7 @@
         "prob_irr_above_15pct": 0.394,
         "prob_irr_above_20pct": 0.16,
         "prob_loss": 0.036,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.907,
         "histogram": {
           "bin_edges": [
@@ -7741,7 +7745,7 @@
           },
           {
             "year": "2026",
-            "close": 55.75
+            "close": 56.08
           }
         ]
       },
@@ -7965,6 +7969,10 @@
         {
           "date": "2026-11-29",
           "score": 54.0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 54.0
         }
       ],
       "sensitivity": null,
@@ -7979,7 +7987,7 @@
         "prob_irr_above_15pct": 0.824,
         "prob_irr_above_20pct": 0.688,
         "prob_loss": 0.015,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.97,
         "histogram": {
           "bin_edges": [
@@ -8107,15 +8115,11 @@
           },
           {
             "year": "2026",
-            "close": 217.82
+            "close": 221.4
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 55.1
-        },
         {
           "date": "2026-10-02",
           "score": 55.1
@@ -8351,6 +8355,10 @@
         {
           "date": "2026-11-29",
           "score": 53.6
+        },
+        {
+          "date": "2026-11-30",
+          "score": 53.6
         }
       ],
       "sensitivity": null,
@@ -8365,7 +8373,7 @@
         "prob_irr_above_15pct": 0.82,
         "prob_irr_above_20pct": 0.663,
         "prob_loss": 0.011,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.977,
         "histogram": {
           "bin_edges": [
@@ -8496,15 +8504,11 @@
           },
           {
             "year": "2026",
-            "close": 38.09
+            "close": 38.03
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 53.3
-        },
         {
           "date": "2026-10-02",
           "score": 53.3
@@ -8740,6 +8744,10 @@
         {
           "date": "2026-11-29",
           "score": 53.4
+        },
+        {
+          "date": "2026-11-30",
+          "score": 53.4
         }
       ],
       "sensitivity": null,
@@ -8754,7 +8762,7 @@
         "prob_irr_above_15pct": 0.601,
         "prob_irr_above_20pct": 0.305,
         "prob_loss": 0.008,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.973,
         "histogram": {
           "bin_edges": [
@@ -8882,15 +8890,11 @@
           },
           {
             "year": "2026",
-            "close": 58.59
+            "close": 59.47
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 49.7
-        },
         {
           "date": "2026-10-02",
           "score": 49.3
@@ -9126,6 +9130,10 @@
         {
           "date": "2026-11-29",
           "score": 53.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 53.1
         }
       ],
       "sensitivity": null,
@@ -9140,7 +9148,7 @@
         "prob_irr_above_15pct": 0.497,
         "prob_irr_above_20pct": 0.256,
         "prob_loss": 0.041,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.91,
         "histogram": {
           "bin_edges": [
@@ -9270,15 +9278,11 @@
           },
           {
             "year": "2026",
-            "close": 38.63
+            "close": 37.74
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 53.4
-        },
         {
           "date": "2026-10-02",
           "score": 53.3
@@ -9514,6 +9518,10 @@
         {
           "date": "2026-11-29",
           "score": 53.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 53.1
         }
       ],
       "sensitivity": null,
@@ -9528,7 +9536,7 @@
         "prob_irr_above_15pct": 0.372,
         "prob_irr_above_20pct": 0.138,
         "prob_loss": 0.03,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.916,
         "histogram": {
           "bin_edges": [
@@ -9656,15 +9664,11 @@
           },
           {
             "year": "2026",
-            "close": 45.37
+            "close": 43.38
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 55.6
-        },
         {
           "date": "2026-10-02",
           "score": 55.4
@@ -9900,6 +9904,10 @@
         {
           "date": "2026-11-29",
           "score": 52.9
+        },
+        {
+          "date": "2026-11-30",
+          "score": 52.9
         }
       ],
       "sensitivity": null,
@@ -9914,7 +9922,7 @@
         "prob_irr_above_15pct": 0.444,
         "prob_irr_above_20pct": 0.221,
         "prob_loss": 0.062,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.881,
         "histogram": {
           "bin_edges": [
@@ -10042,15 +10050,11 @@
           },
           {
             "year": "2026",
-            "close": 11.11
+            "close": 11.05
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 47.0
-        },
         {
           "date": "2026-10-02",
           "score": 47.7
@@ -10286,6 +10290,10 @@
         {
           "date": "2026-11-29",
           "score": 52.6
+        },
+        {
+          "date": "2026-11-30",
+          "score": 52.6
         }
       ],
       "sensitivity": null,
@@ -10300,7 +10308,7 @@
         "prob_irr_above_15pct": 0.808,
         "prob_irr_above_20pct": 0.665,
         "prob_loss": 0.017,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.966,
         "histogram": {
           "bin_edges": [
@@ -10425,15 +10433,11 @@
           },
           {
             "year": "2026",
-            "close": 19.81
+            "close": 19.13
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 62.5
-        },
         {
           "date": "2026-10-02",
           "score": 62.5
@@ -10669,6 +10673,10 @@
         {
           "date": "2026-11-29",
           "score": 52.5
+        },
+        {
+          "date": "2026-11-30",
+          "score": 52.5
         }
       ],
       "sensitivity": null,
@@ -10766,15 +10774,11 @@
           },
           {
             "year": "2026",
-            "close": 8.46
+            "close": 9.77
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 51.5
-        },
         {
           "date": "2026-10-02",
           "score": 51.5
@@ -11010,6 +11014,10 @@
         {
           "date": "2026-11-29",
           "score": 51.5
+        },
+        {
+          "date": "2026-11-30",
+          "score": 51.5
         }
       ],
       "sensitivity": null,
@@ -11108,15 +11116,11 @@
           },
           {
             "year": "2026",
-            "close": 194.24
+            "close": 197.27
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 29.7
-        },
         {
           "date": "2026-10-02",
           "score": 29.7
@@ -11352,6 +11356,10 @@
         {
           "date": "2026-11-29",
           "score": 51.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 51.1
         }
       ],
       "sensitivity": null,
@@ -11366,7 +11374,7 @@
         "prob_irr_above_15pct": 0.441,
         "prob_irr_above_20pct": 0.218,
         "prob_loss": 0.062,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.88,
         "histogram": {
           "bin_edges": [
@@ -11497,15 +11505,11 @@
           },
           {
             "year": "2026",
-            "close": 27.0
+            "close": 26.91
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 52.0
-        },
         {
           "date": "2026-10-02",
           "score": 52.0
@@ -11741,6 +11745,10 @@
         {
           "date": "2026-11-29",
           "score": 50.6
+        },
+        {
+          "date": "2026-11-30",
+          "score": 50.6
         }
       ],
       "sensitivity": null,
@@ -11755,7 +11763,7 @@
         "prob_irr_above_15pct": 0.506,
         "prob_irr_above_20pct": 0.209,
         "prob_loss": 0.009,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.965,
         "histogram": {
           "bin_edges": [
@@ -11885,15 +11893,11 @@
           },
           {
             "year": "2026",
-            "close": 185.24
+            "close": 184.26
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 38.2
-        },
         {
           "date": "2026-10-02",
           "score": 38.3
@@ -12129,6 +12133,10 @@
         {
           "date": "2026-11-29",
           "score": 48.8
+        },
+        {
+          "date": "2026-11-30",
+          "score": 48.8
         }
       ],
       "sensitivity": null,
@@ -12143,7 +12151,7 @@
         "prob_irr_above_15pct": 0.801,
         "prob_irr_above_20pct": 0.652,
         "prob_loss": 0.017,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.966,
         "histogram": {
           "bin_edges": [
@@ -12273,15 +12281,11 @@
           },
           {
             "year": "2026",
-            "close": 201.5
+            "close": 197.82
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 52.0
-        },
         {
           "date": "2026-10-02",
           "score": 51.9
@@ -12517,6 +12521,10 @@
         {
           "date": "2026-11-29",
           "score": 48.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 48.3
         }
       ],
       "sensitivity": null,
@@ -12531,7 +12539,7 @@
         "prob_irr_above_15pct": 0.414,
         "prob_irr_above_20pct": 0.195,
         "prob_loss": 0.062,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.877,
         "histogram": {
           "bin_edges": [
@@ -12661,15 +12669,11 @@
           },
           {
             "year": "2026",
-            "close": 158.57
+            "close": 163.13
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 43.2
-        },
         {
           "date": "2026-10-02",
           "score": 43.2
@@ -12905,6 +12909,10 @@
         {
           "date": "2026-11-29",
           "score": 48.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 48.3
         }
       ],
       "sensitivity": null,
@@ -12919,7 +12927,7 @@
         "prob_irr_above_15pct": 0.793,
         "prob_irr_above_20pct": 0.637,
         "prob_loss": 0.018,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.964,
         "histogram": {
           "bin_edges": [
@@ -13046,15 +13054,11 @@
           },
           {
             "year": "2026",
-            "close": 145.46
+            "close": 143.9
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 50.3
-        },
         {
           "date": "2026-10-02",
           "score": 50.3
@@ -13290,6 +13294,10 @@
         {
           "date": "2026-11-29",
           "score": 48.0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 48.0
         }
       ],
       "sensitivity": null,
@@ -13304,7 +13312,7 @@
         "prob_irr_above_15pct": 0.252,
         "prob_irr_above_20pct": 0.083,
         "prob_loss": 0.08,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.826,
         "histogram": {
           "bin_edges": [
@@ -13434,15 +13442,11 @@
           },
           {
             "year": "2026",
-            "close": 131.17
+            "close": 137.05
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 62.3
-        },
         {
           "date": "2026-10-02",
           "score": 60.4
@@ -13678,6 +13682,10 @@
         {
           "date": "2026-11-29",
           "score": 47.8
+        },
+        {
+          "date": "2026-11-30",
+          "score": 47.8
         }
       ],
       "sensitivity": null,
@@ -13692,7 +13700,7 @@
         "prob_irr_above_15pct": 0.8,
         "prob_irr_above_20pct": 0.65,
         "prob_loss": 0.017,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.966,
         "histogram": {
           "bin_edges": [
@@ -13819,15 +13827,11 @@
           },
           {
             "year": "2026",
-            "close": 89.06
+            "close": 89.45
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 47.8
-        },
         {
           "date": "2026-10-02",
           "score": 47.8
@@ -14063,6 +14067,10 @@
         {
           "date": "2026-11-29",
           "score": 47.4
+        },
+        {
+          "date": "2026-11-30",
+          "score": 47.4
         }
       ],
       "sensitivity": null,
@@ -14077,8 +14085,8 @@
         "prob_irr_above_15pct": 0.727,
         "prob_irr_above_20pct": 0.529,
         "prob_loss": 0.02,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.955,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.956,
         "histogram": {
           "bin_edges": [
             -0.2681,
@@ -14207,15 +14215,11 @@
           },
           {
             "year": "2026",
-            "close": 4.99
+            "close": 5.07
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 35.6
-        },
         {
           "date": "2026-10-02",
           "score": 35.5
@@ -14451,6 +14455,10 @@
         {
           "date": "2026-11-29",
           "score": 46.7
+        },
+        {
+          "date": "2026-11-30",
+          "score": 46.7
         }
       ],
       "sensitivity": null,
@@ -14465,7 +14473,7 @@
         "prob_irr_above_15pct": 0.123,
         "prob_irr_above_20pct": 0.03,
         "prob_loss": 0.208,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.647,
         "histogram": {
           "bin_edges": [
@@ -14593,15 +14601,11 @@
           },
           {
             "year": "2026",
-            "close": 38.79
+            "close": 38.45
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 50.0
-        },
         {
           "date": "2026-10-02",
           "score": 49.9
@@ -14837,6 +14841,10 @@
         {
           "date": "2026-11-29",
           "score": 46.6
+        },
+        {
+          "date": "2026-11-30",
+          "score": 46.6
         }
       ],
       "sensitivity": null,
@@ -14851,7 +14859,7 @@
         "prob_irr_above_15pct": 0.575,
         "prob_irr_above_20pct": 0.345,
         "prob_loss": 0.04,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.916,
         "histogram": {
           "bin_edges": [
@@ -14979,15 +14987,11 @@
           },
           {
             "year": "2026",
-            "close": 60.0
+            "close": 61.44
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 29.2
-        },
         {
           "date": "2026-10-02",
           "score": 29.6
@@ -15223,6 +15227,10 @@
         {
           "date": "2026-11-29",
           "score": 46.5
+        },
+        {
+          "date": "2026-11-30",
+          "score": 46.5
         }
       ],
       "sensitivity": null,
@@ -15237,7 +15245,7 @@
         "prob_irr_above_15pct": 0.573,
         "prob_irr_above_20pct": 0.338,
         "prob_loss": 0.039,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.915,
         "histogram": {
           "bin_edges": [
@@ -15362,15 +15370,11 @@
           },
           {
             "year": "2026",
-            "close": 37.23
+            "close": 36.9
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 49.7
-        },
         {
           "date": "2026-10-02",
           "score": 49.8
@@ -15606,6 +15610,10 @@
         {
           "date": "2026-11-29",
           "score": 46.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 46.1
         }
       ],
       "sensitivity": null,
@@ -15620,7 +15628,7 @@
         "prob_irr_above_15pct": 0.284,
         "prob_irr_above_20pct": 0.096,
         "prob_loss": 0.064,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.856,
         "histogram": {
           "bin_edges": [
@@ -15748,15 +15756,11 @@
           },
           {
             "year": "2026",
-            "close": 77.7
+            "close": 79.6
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 45.6
-        },
         {
           "date": "2026-10-02",
           "score": 45.6
@@ -15992,6 +15996,10 @@
         {
           "date": "2026-11-29",
           "score": 46.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 46.1
         }
       ],
       "sensitivity": null,
@@ -16006,7 +16014,7 @@
         "prob_irr_above_15pct": 0.208,
         "prob_irr_above_20pct": 0.072,
         "prob_loss": 0.14,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.746,
         "histogram": {
           "bin_edges": [
@@ -16136,15 +16144,11 @@
           },
           {
             "year": "2026",
-            "close": 30.2
+            "close": 30.17
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 52.3
-        },
         {
           "date": "2026-10-02",
           "score": 52.3
@@ -16380,6 +16384,10 @@
         {
           "date": "2026-11-29",
           "score": 45.9
+        },
+        {
+          "date": "2026-11-30",
+          "score": 45.9
         }
       ],
       "sensitivity": null,
@@ -16394,8 +16402,8 @@
         "prob_irr_above_15pct": 0.359,
         "prob_irr_above_20pct": 0.133,
         "prob_loss": 0.033,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.908,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.909,
         "histogram": {
           "bin_edges": [
             -0.1947,
@@ -16525,15 +16533,11 @@
           },
           {
             "year": "2026",
-            "close": 200.92
+            "close": 200.72
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 39.0
-        },
         {
           "date": "2026-10-02",
           "score": 38.9
@@ -16769,6 +16773,10 @@
         {
           "date": "2026-11-29",
           "score": 44.2
+        },
+        {
+          "date": "2026-11-30",
+          "score": 44.2
         }
       ],
       "sensitivity": null,
@@ -16783,7 +16791,7 @@
         "prob_irr_above_15pct": 0.371,
         "prob_irr_above_20pct": 0.169,
         "prob_loss": 0.079,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.851,
         "histogram": {
           "bin_edges": [
@@ -16911,15 +16919,11 @@
           },
           {
             "year": "2026",
-            "close": 119.79
+            "close": 122.46
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 43.3
-        },
         {
           "date": "2026-10-02",
           "score": 43.3
@@ -17155,6 +17159,10 @@
         {
           "date": "2026-11-29",
           "score": 44.2
+        },
+        {
+          "date": "2026-11-30",
+          "score": 44.2
         }
       ],
       "sensitivity": null,
@@ -17169,8 +17177,8 @@
         "prob_irr_above_15pct": 0.532,
         "prob_irr_above_20pct": 0.264,
         "prob_loss": 0.02,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.942,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.943,
         "histogram": {
           "bin_edges": [
             -0.1904,
@@ -17299,15 +17307,11 @@
           },
           {
             "year": "2026",
-            "close": 13.11
+            "close": 13.6
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 34.0
-        },
         {
           "date": "2026-10-02",
           "score": 33.9
@@ -17543,6 +17547,10 @@
         {
           "date": "2026-11-29",
           "score": 43.7
+        },
+        {
+          "date": "2026-11-30",
+          "score": 43.7
         }
       ],
       "sensitivity": null,
@@ -17557,7 +17565,7 @@
         "prob_irr_above_15pct": 0.123,
         "prob_irr_above_20pct": 0.03,
         "prob_loss": 0.208,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.647,
         "histogram": {
           "bin_edges": [
@@ -17684,15 +17692,11 @@
           },
           {
             "year": "2026",
-            "close": 26.77
+            "close": 26.83
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 44.8
-        },
         {
           "date": "2026-10-02",
           "score": 45.0
@@ -17928,6 +17932,10 @@
         {
           "date": "2026-11-29",
           "score": 43.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 43.3
         }
       ],
       "sensitivity": null,
@@ -17942,8 +17950,8 @@
         "prob_irr_above_15pct": 0.216,
         "prob_irr_above_20pct": 0.069,
         "prob_loss": 0.105,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.786,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.787,
         "histogram": {
           "bin_edges": [
             -0.3727,
@@ -18070,15 +18078,11 @@
           },
           {
             "year": "2026",
-            "close": 37.71
+            "close": 37.21
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 32.8
-        },
         {
           "date": "2026-10-02",
           "score": 32.8
@@ -18314,6 +18318,10 @@
         {
           "date": "2026-11-29",
           "score": 43.2
+        },
+        {
+          "date": "2026-11-30",
+          "score": 43.2
         }
       ],
       "sensitivity": null,
@@ -18415,15 +18423,11 @@
           },
           {
             "year": "2026",
-            "close": 2.76
+            "close": 2.72
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 43.7
-        },
         {
           "date": "2026-10-02",
           "score": 43.7
@@ -18658,6 +18662,10 @@
         },
         {
           "date": "2026-11-29",
+          "score": 43.2
+        },
+        {
+          "date": "2026-11-30",
           "score": 43.2
         }
       ],
@@ -18760,15 +18768,11 @@
           },
           {
             "year": "2026",
-            "close": 20.18
+            "close": 20.16
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 32.4
-        },
         {
           "date": "2026-10-02",
           "score": 32.4
@@ -19003,6 +19007,10 @@
         },
         {
           "date": "2026-11-29",
+          "score": 42.4
+        },
+        {
+          "date": "2026-11-30",
           "score": 42.4
         }
       ],
@@ -19106,15 +19114,11 @@
           },
           {
             "year": "2026",
-            "close": 9.16
+            "close": 9.17
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 37.8
-        },
         {
           "date": "2026-10-02",
           "score": 37.2
@@ -19350,6 +19354,10 @@
         {
           "date": "2026-11-29",
           "score": 41.4
+        },
+        {
+          "date": "2026-11-30",
+          "score": 41.4
         }
       ],
       "sensitivity": null,
@@ -19451,15 +19459,11 @@
           },
           {
             "year": "2026",
-            "close": 140.85
+            "close": 142.89
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 54.5
-        },
         {
           "date": "2026-10-02",
           "score": 55.0
@@ -19695,6 +19699,10 @@
         {
           "date": "2026-11-29",
           "score": 41.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 41.3
         }
       ],
       "sensitivity": null,
@@ -19709,7 +19717,7 @@
         "prob_irr_above_15pct": 0.8,
         "prob_irr_above_20pct": 0.65,
         "prob_loss": 0.017,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.966,
         "histogram": {
           "bin_edges": [
@@ -19840,15 +19848,11 @@
           },
           {
             "year": "2026",
-            "close": 75.9
+            "close": 78.98
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 40.2
-        },
         {
           "date": "2026-10-02",
           "score": 40.2
@@ -20084,6 +20088,10 @@
         {
           "date": "2026-11-29",
           "score": 40.7
+        },
+        {
+          "date": "2026-11-30",
+          "score": 40.7
         }
       ],
       "sensitivity": null,
@@ -20098,7 +20106,7 @@
         "prob_irr_above_15pct": 0.8,
         "prob_irr_above_20pct": 0.65,
         "prob_loss": 0.017,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.966,
         "histogram": {
           "bin_edges": [
@@ -20225,15 +20233,11 @@
           },
           {
             "year": "2026",
-            "close": 93.47
+            "close": 94.08
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 40.0
-        },
         {
           "date": "2026-10-02",
           "score": 40.0
@@ -20469,6 +20473,10 @@
         {
           "date": "2026-11-29",
           "score": 40.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 40.1
         }
       ],
       "sensitivity": null,
@@ -20483,7 +20491,7 @@
         "prob_irr_above_15pct": 0.501,
         "prob_irr_above_20pct": 0.269,
         "prob_loss": 0.051,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.897,
         "histogram": {
           "bin_edges": [
@@ -20610,15 +20618,11 @@
           },
           {
             "year": "2026",
-            "close": 710.08
+            "close": 711.14
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 47.0
-        },
         {
           "date": "2026-10-02",
           "score": 47.0
@@ -20854,6 +20858,10 @@
         {
           "date": "2026-11-29",
           "score": 39.9
+        },
+        {
+          "date": "2026-11-30",
+          "score": 39.9
         }
       ],
       "sensitivity": null,
@@ -20868,8 +20876,8 @@
         "prob_irr_above_15pct": 0.706,
         "prob_irr_above_20pct": 0.509,
         "prob_loss": 0.024,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.945,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.946,
         "histogram": {
           "bin_edges": [
             -0.3084,
@@ -20998,15 +21006,11 @@
           },
           {
             "year": "2026",
-            "close": 269.5
+            "close": 276.2
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 38.7
-        },
         {
           "date": "2026-10-02",
           "score": 38.7
@@ -21242,6 +21246,10 @@
         {
           "date": "2026-11-29",
           "score": 39.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 39.3
         }
       ],
       "sensitivity": null,
@@ -21256,7 +21264,7 @@
         "prob_irr_above_15pct": 0.746,
         "prob_irr_above_20pct": 0.571,
         "prob_loss": 0.021,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.955,
         "histogram": {
           "bin_edges": [
@@ -21384,15 +21392,11 @@
           },
           {
             "year": "2026",
-            "close": 37.51
+            "close": 36.66
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 54.6
-        },
         {
           "date": "2026-10-02",
           "score": 54.3
@@ -21628,6 +21632,10 @@
         {
           "date": "2026-11-29",
           "score": 38.6
+        },
+        {
+          "date": "2026-11-30",
+          "score": 38.6
         }
       ],
       "sensitivity": null,
@@ -21642,8 +21650,8 @@
         "prob_irr_above_15pct": 0.17,
         "prob_irr_above_20pct": 0.048,
         "prob_loss": 0.151,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.725,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.726,
         "histogram": {
           "bin_edges": [
             -0.825,
@@ -21772,15 +21780,11 @@
           },
           {
             "year": "2026",
-            "close": 19.12
+            "close": 19.64
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 47.4
-        },
         {
           "date": "2026-10-02",
           "score": 48.3
@@ -22016,6 +22020,10 @@
         {
           "date": "2026-11-29",
           "score": 38.5
+        },
+        {
+          "date": "2026-11-30",
+          "score": 38.5
         }
       ],
       "sensitivity": null,
@@ -22030,8 +22038,8 @@
         "prob_irr_above_15pct": 0.791,
         "prob_irr_above_20pct": 0.633,
         "prob_loss": 0.018,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.963,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.964,
         "histogram": {
           "bin_edges": [
             -0.2747,
@@ -22160,15 +22168,11 @@
           },
           {
             "year": "2026",
-            "close": 118.21
+            "close": 120.52
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 38.4
-        },
         {
           "date": "2026-10-02",
           "score": 38.4
@@ -22404,6 +22408,10 @@
         {
           "date": "2026-11-29",
           "score": 38.2
+        },
+        {
+          "date": "2026-11-30",
+          "score": 38.2
         }
       ],
       "sensitivity": null,
@@ -22418,7 +22426,7 @@
         "prob_irr_above_15pct": 0.123,
         "prob_irr_above_20pct": 0.03,
         "prob_loss": 0.208,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.647,
         "histogram": {
           "bin_edges": [
@@ -22545,15 +22553,11 @@
           },
           {
             "year": "2026",
-            "close": 99.25
+            "close": 100.89
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 57.2
-        },
         {
           "date": "2026-10-02",
           "score": 57.2
@@ -22789,6 +22793,10 @@
         {
           "date": "2026-11-29",
           "score": 37.9
+        },
+        {
+          "date": "2026-11-30",
+          "score": 37.9
         }
       ],
       "sensitivity": null,
@@ -22803,7 +22811,7 @@
         "prob_irr_above_15pct": 0.411,
         "prob_irr_above_20pct": 0.197,
         "prob_loss": 0.07,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.868,
         "histogram": {
           "bin_edges": [
@@ -22877,35 +22885,30 @@
       "ticker": "FUL",
       "historical": {
         "years": [
-          "2021",
           "2022",
           "2023",
           "2024",
           "2025"
         ],
         "revenue": [
-          null,
           3749183000.0,
           3510934000.0,
           3568736000.0,
           3473589000.0
         ],
         "ebitda": [
-          null,
           490425000.0,
           528603000.0,
           490497000.0,
           527084000.0
         ],
         "debt": [
-          null,
           1799872000.0,
           1902771000.0,
           2074648000.0,
           2076029000.0
         ],
         "cash": [
-          null,
           79910000.0,
           179453000.0,
           169352000.0,
@@ -22934,15 +22937,11 @@
           },
           {
             "year": "2026",
-            "close": 50.22
+            "close": 50.35
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 43.8
-        },
         {
           "date": "2026-10-02",
           "score": 43.8
@@ -23178,6 +23177,10 @@
         {
           "date": "2026-11-29",
           "score": 37.7
+        },
+        {
+          "date": "2026-11-30",
+          "score": 37.7
         }
       ],
       "sensitivity": null,
@@ -23192,7 +23195,7 @@
         "prob_irr_above_15pct": 0.25,
         "prob_irr_above_20pct": 0.083,
         "prob_loss": 0.081,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.825,
         "histogram": {
           "bin_edges": [
@@ -23323,15 +23326,11 @@
           },
           {
             "year": "2026",
-            "close": 31.82
+            "close": 32.01
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 34.7
-        },
         {
           "date": "2026-10-02",
           "score": 36.0
@@ -23567,6 +23566,10 @@
         {
           "date": "2026-11-29",
           "score": 37.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 37.3
         }
       ],
       "sensitivity": null,
@@ -23581,7 +23584,7 @@
         "prob_irr_above_15pct": 0.717,
         "prob_irr_above_20pct": 0.522,
         "prob_loss": 0.023,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.949,
         "histogram": {
           "bin_edges": [
@@ -23709,15 +23712,11 @@
           },
           {
             "year": "2026",
-            "close": 20.37
+            "close": 19.48
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 31.4
-        },
         {
           "date": "2026-10-02",
           "score": 34.0
@@ -23953,6 +23952,10 @@
         {
           "date": "2026-11-29",
           "score": 37.0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 37.0
         }
       ],
       "sensitivity": null,
@@ -23967,7 +23970,7 @@
         "prob_irr_above_15pct": 0.223,
         "prob_irr_above_20pct": 0.071,
         "prob_loss": 0.101,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.795,
         "histogram": {
           "bin_edges": [
@@ -24094,15 +24097,11 @@
           },
           {
             "year": "2026",
-            "close": 35.57
+            "close": 35.94
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 55.3
-        },
         {
           "date": "2026-10-02",
           "score": 55.3
@@ -24338,6 +24337,10 @@
         {
           "date": "2026-11-29",
           "score": 36.4
+        },
+        {
+          "date": "2026-11-30",
+          "score": 36.4
         }
       ],
       "sensitivity": null,
@@ -24352,7 +24355,7 @@
         "prob_irr_above_15pct": 0.472,
         "prob_irr_above_20pct": 0.244,
         "prob_loss": 0.057,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.889,
         "histogram": {
           "bin_edges": [
@@ -24482,15 +24485,11 @@
           },
           {
             "year": "2026",
-            "close": 55.27
+            "close": 54.05
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 32.8
-        },
         {
           "date": "2026-10-02",
           "score": 34.7
@@ -24726,6 +24725,10 @@
         {
           "date": "2026-11-29",
           "score": 36.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 36.3
         }
       ],
       "sensitivity": null,
@@ -24740,7 +24743,7 @@
         "prob_irr_above_15pct": 0.798,
         "prob_irr_above_20pct": 0.644,
         "prob_loss": 0.017,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.965,
         "histogram": {
           "bin_edges": [
@@ -24870,15 +24873,11 @@
           },
           {
             "year": "2026",
-            "close": 177.92
+            "close": 176.31
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 41.9
-        },
         {
           "date": "2026-10-02",
           "score": 41.1
@@ -25114,6 +25113,10 @@
         {
           "date": "2026-11-29",
           "score": 36.2
+        },
+        {
+          "date": "2026-11-30",
+          "score": 36.2
         }
       ],
       "sensitivity": null,
@@ -25128,7 +25131,7 @@
         "prob_irr_above_15pct": 0.732,
         "prob_irr_above_20pct": 0.545,
         "prob_loss": 0.022,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.952,
         "histogram": {
           "bin_edges": [
@@ -25259,15 +25262,11 @@
           },
           {
             "year": "2026",
-            "close": 30.39
+            "close": 30.73
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 36.8
-        },
         {
           "date": "2026-10-02",
           "score": 36.8
@@ -25503,6 +25502,10 @@
         {
           "date": "2026-11-29",
           "score": 36.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 36.1
         }
       ],
       "sensitivity": null,
@@ -25517,7 +25520,7 @@
         "prob_irr_above_15pct": 0.8,
         "prob_irr_above_20pct": 0.65,
         "prob_loss": 0.017,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.966,
         "histogram": {
           "bin_edges": [
@@ -25648,15 +25651,11 @@
           },
           {
             "year": "2026",
-            "close": 282.09
+            "close": 285.2
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 35.3
-        },
         {
           "date": "2026-10-02",
           "score": 35.3
@@ -25892,6 +25891,10 @@
         {
           "date": "2026-11-29",
           "score": 36.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 36.1
         }
       ],
       "sensitivity": null,
@@ -25906,8 +25909,8 @@
         "prob_irr_above_15pct": 0.132,
         "prob_irr_above_20pct": 0.035,
         "prob_loss": 0.204,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.653,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.654,
         "histogram": {
           "bin_edges": [
             -0.5402,
@@ -26032,15 +26035,11 @@
           },
           {
             "year": "2026",
-            "close": 95.62
+            "close": 94.08
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 48.8
-        },
         {
           "date": "2026-10-02",
           "score": 48.6
@@ -26276,6 +26275,10 @@
         {
           "date": "2026-11-29",
           "score": 36.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 36.1
         }
       ],
       "sensitivity": null,
@@ -26290,7 +26293,7 @@
         "prob_irr_above_15pct": 0.174,
         "prob_irr_above_20pct": 0.053,
         "prob_loss": 0.158,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.719,
         "histogram": {
           "bin_edges": [
@@ -26422,15 +26425,11 @@
           },
           {
             "year": "2026",
-            "close": 207.01
+            "close": 217.7
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 41.4
-        },
         {
           "date": "2026-10-02",
           "score": 40.9
@@ -26666,6 +26665,10 @@
         {
           "date": "2026-11-29",
           "score": 35.2
+        },
+        {
+          "date": "2026-11-30",
+          "score": 35.2
         }
       ],
       "sensitivity": null,
@@ -26680,7 +26683,7 @@
         "prob_irr_above_15pct": 0.8,
         "prob_irr_above_20pct": 0.65,
         "prob_loss": 0.017,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.966,
         "histogram": {
           "bin_edges": [
@@ -26806,15 +26809,11 @@
           },
           {
             "year": "2026",
-            "close": 136.91
+            "close": 139.89
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 34.0
-        },
         {
           "date": "2026-10-02",
           "score": 34.0
@@ -27050,6 +27049,10 @@
         {
           "date": "2026-11-29",
           "score": 34.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 34.3
         }
       ],
       "sensitivity": null,
@@ -27064,7 +27067,7 @@
         "prob_irr_above_15pct": 0.293,
         "prob_irr_above_20pct": 0.117,
         "prob_loss": 0.101,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.81,
         "histogram": {
           "bin_edges": [
@@ -27195,15 +27198,11 @@
           },
           {
             "year": "2026",
-            "close": 25.66
+            "close": 25.69
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 34.4
-        },
         {
           "date": "2026-10-02",
           "score": 34.4
@@ -27439,6 +27438,10 @@
         {
           "date": "2026-11-29",
           "score": 33.7
+        },
+        {
+          "date": "2026-11-30",
+          "score": 33.7
         }
       ],
       "sensitivity": null,
@@ -27453,8 +27456,8 @@
         "prob_irr_above_15pct": 0.125,
         "prob_irr_above_20pct": 0.031,
         "prob_loss": 0.208,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.647,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.648,
         "histogram": {
           "bin_edges": [
             -0.5402,
@@ -27583,15 +27586,11 @@
           },
           {
             "year": "2026",
-            "close": 40.75
+            "close": 38.9
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 39.0
-        },
         {
           "date": "2026-10-02",
           "score": 39.7
@@ -27827,6 +27826,10 @@
         {
           "date": "2026-11-29",
           "score": 33.7
+        },
+        {
+          "date": "2026-11-30",
+          "score": 33.7
         }
       ],
       "sensitivity": null,
@@ -27841,7 +27844,7 @@
         "prob_irr_above_15pct": 0.69,
         "prob_irr_above_20pct": 0.482,
         "prob_loss": 0.026,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.942,
         "histogram": {
           "bin_edges": [
@@ -27972,15 +27975,11 @@
           },
           {
             "year": "2026",
-            "close": 103.08
+            "close": 101.65
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 43.1
-        },
         {
           "date": "2026-10-02",
           "score": 43.5
@@ -28216,6 +28215,10 @@
         {
           "date": "2026-11-29",
           "score": 33.5
+        },
+        {
+          "date": "2026-11-30",
+          "score": 33.5
         }
       ],
       "sensitivity": null,
@@ -28230,7 +28233,7 @@
         "prob_irr_above_15pct": 0.172,
         "prob_irr_above_20pct": 0.05,
         "prob_loss": 0.148,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.728,
         "histogram": {
           "bin_edges": [
@@ -28361,15 +28364,11 @@
           },
           {
             "year": "2026",
-            "close": 130.97
+            "close": 134.18
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 39.6
-        },
         {
           "date": "2026-10-02",
           "score": 39.3
@@ -28605,6 +28604,10 @@
         {
           "date": "2026-11-29",
           "score": 33.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 33.3
         }
       ],
       "sensitivity": null,
@@ -28619,7 +28622,7 @@
         "prob_irr_above_15pct": 0.123,
         "prob_irr_above_20pct": 0.03,
         "prob_loss": 0.208,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.647,
         "histogram": {
           "bin_edges": [
@@ -28747,15 +28750,11 @@
           },
           {
             "year": "2026",
-            "close": 51.39
+            "close": 51.26
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 31.8
-        },
         {
           "date": "2026-10-02",
           "score": 31.8
@@ -28991,6 +28990,10 @@
         {
           "date": "2026-11-29",
           "score": 32.8
+        },
+        {
+          "date": "2026-11-30",
+          "score": 32.8
         }
       ],
       "sensitivity": null,
@@ -29005,8 +29008,8 @@
         "prob_irr_above_15pct": 0.208,
         "prob_irr_above_20pct": 0.07,
         "prob_loss": 0.137,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.751,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.752,
         "histogram": {
           "bin_edges": [
             -0.5123,
@@ -29136,15 +29139,11 @@
           },
           {
             "year": "2026",
-            "close": 13.55
+            "close": 13.21
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 42.3
-        },
         {
           "date": "2026-10-02",
           "score": 40.1
@@ -29380,6 +29379,10 @@
         {
           "date": "2026-11-29",
           "score": 30.7
+        },
+        {
+          "date": "2026-11-30",
+          "score": 30.7
         }
       ],
       "sensitivity": null,
@@ -29394,7 +29397,7 @@
         "prob_irr_above_15pct": 0.126,
         "prob_irr_above_20pct": 0.031,
         "prob_loss": 0.208,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.648,
         "histogram": {
           "bin_edges": [
@@ -29525,15 +29528,11 @@
           },
           {
             "year": "2026",
-            "close": 1.79
+            "close": 1.86
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 30.5
-        },
         {
           "date": "2026-10-02",
           "score": 30.5
@@ -29769,6 +29768,10 @@
         {
           "date": "2026-11-29",
           "score": 30.4
+        },
+        {
+          "date": "2026-11-30",
+          "score": 30.4
         }
       ],
       "sensitivity": null,
@@ -29783,7 +29786,7 @@
         "prob_irr_above_15pct": 0.147,
         "prob_irr_above_20pct": 0.04,
         "prob_loss": 0.183,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.684,
         "histogram": {
           "bin_edges": [
@@ -29914,15 +29917,11 @@
           },
           {
             "year": "2026",
-            "close": 78.9
+            "close": 77.35
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 39.1
-        },
         {
           "date": "2026-10-02",
           "score": 39.7
@@ -30158,6 +30157,10 @@
         {
           "date": "2026-11-29",
           "score": 29.6
+        },
+        {
+          "date": "2026-11-30",
+          "score": 29.6
         }
       ],
       "sensitivity": null,
@@ -30172,7 +30175,7 @@
         "prob_irr_above_15pct": 0.134,
         "prob_irr_above_20pct": 0.035,
         "prob_loss": 0.202,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.655,
         "histogram": {
           "bin_edges": [
@@ -30303,15 +30306,11 @@
           },
           {
             "year": "2026",
-            "close": 56.01
+            "close": 54.52
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 28.9
-        },
         {
           "date": "2026-10-02",
           "score": 28.9
@@ -30547,6 +30546,10 @@
         {
           "date": "2026-11-29",
           "score": 28.5
+        },
+        {
+          "date": "2026-11-30",
+          "score": 28.5
         }
       ],
       "sensitivity": null,
@@ -30561,7 +30564,7 @@
         "prob_irr_above_15pct": 0.123,
         "prob_irr_above_20pct": 0.03,
         "prob_loss": 0.208,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.647,
         "histogram": {
           "bin_edges": [
@@ -30693,15 +30696,11 @@
           },
           {
             "year": "2026",
-            "close": 178.11
+            "close": 174.93
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 25.2
-        },
         {
           "date": "2026-10-02",
           "score": 25.2
@@ -30937,6 +30936,10 @@
         {
           "date": "2026-11-29",
           "score": 26.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 26.1
         }
       ],
       "sensitivity": null,
@@ -30951,8 +30954,8 @@
         "prob_irr_above_15pct": 0.125,
         "prob_irr_above_20pct": 0.031,
         "prob_loss": 0.208,
-        "benchmark_cagr": 0.037,
-        "prob_beat_benchmark": 0.647,
+        "benchmark_cagr": 0.0369,
+        "prob_beat_benchmark": 0.648,
         "histogram": {
           "bin_edges": [
             -0.5402,
@@ -31083,15 +31086,11 @@
           },
           {
             "year": "2026",
-            "close": 12.58
+            "close": 12.81
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 59.8
-        },
         {
           "date": "2026-10-02",
           "score": 59.6
@@ -31327,6 +31326,10 @@
         {
           "date": "2026-11-29",
           "score": 24.1
+        },
+        {
+          "date": "2026-11-30",
+          "score": 24.1
         }
       ],
       "sensitivity": null,
@@ -31429,15 +31432,11 @@
           },
           {
             "year": "2026",
-            "close": 14.22
+            "close": 14.1
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 23.9
-        },
         {
           "date": "2026-10-02",
           "score": 23.9
@@ -31672,6 +31671,10 @@
         },
         {
           "date": "2026-11-29",
+          "score": 24.1
+        },
+        {
+          "date": "2026-11-30",
           "score": 24.1
         }
       ],
@@ -31770,15 +31773,11 @@
           },
           {
             "year": "2026",
-            "close": 18.85
+            "close": 18.78
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 43.9
-        },
         {
           "date": "2026-10-02",
           "score": 43.9
@@ -32013,6 +32012,10 @@
         },
         {
           "date": "2026-11-29",
+          "score": 23.9
+        },
+        {
+          "date": "2026-11-30",
           "score": 23.9
         }
       ],
@@ -32117,15 +32120,11 @@
           },
           {
             "year": "2026",
-            "close": 66.51
+            "close": 66.6
           }
         ]
       },
       "score_history": [
-        {
-          "date": "2026-10-01",
-          "score": 16.1
-        },
         {
           "date": "2026-10-02",
           "score": 16.1
@@ -32361,6 +32360,10 @@
         {
           "date": "2026-11-29",
           "score": 21.3
+        },
+        {
+          "date": "2026-11-30",
+          "score": 21.3
         }
       ],
       "sensitivity": null,
@@ -32375,7 +32378,7 @@
         "prob_irr_above_15pct": 0.123,
         "prob_irr_above_20pct": 0.03,
         "prob_loss": 0.208,
-        "benchmark_cagr": 0.037,
+        "benchmark_cagr": 0.0369,
         "prob_beat_benchmark": 0.647,
         "histogram": {
           "bin_edges": [
