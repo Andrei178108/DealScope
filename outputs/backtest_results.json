@@ -1,12 +1,12 @@
 {
-  "n": 27,
-  "spearman_correlation": 0.269,
-  "p_value": 0.1749,
+  "n": 29,
+  "spearman_correlation": 0.311,
+  "p_value": 0.101,
   "interpretation": "Sin relación estadísticamente significativa en esta muestra (muestra pequeña / período único).",
-  "avg_return_top_third": 0.5774,
-  "avg_return_bottom_third": -0.0638,
+  "avg_return_top_third": 0.7278,
+  "avg_return_bottom_third": -0.0677,
   "benchmark_ticker": "^SP600 (S&P SmallCap 600)",
-  "benchmark_return": 0.4579,
+  "benchmark_return": 0.4538,
   "beat_benchmark": true,
   "results": [
     {
@@ -14,189 +14,203 @@
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 77.0,
-      "forward_return": 0.3826
+      "forward_return": 0.3806
     },
     {
       "ticker": "PLAB",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 72.2,
-      "forward_return": 0.587
+      "forward_return": 0.5645
     },
     {
       "ticker": "AWR",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 68.5,
-      "forward_return": 0.0639
+      "forward_return": 0.066
     },
     {
       "ticker": "JJSF",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 51.1,
-      "forward_return": -0.3128
+      "forward_return": -0.3147
+    },
+    {
+      "ticker": "ESE",
+      "backtest_year": "2022",
+      "current_year": "2026",
+      "historical_score": 51.0,
+      "forward_return": 1.5508
     },
     {
       "ticker": "NVEC",
       "backtest_year": "2023",
       "current_year": "2026",
       "historical_score": 50.0,
-      "forward_return": 0.5864
+      "forward_return": 0.5508
     },
     {
       "ticker": "BLBD",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 50.0,
-      "forward_return": 3.0336
+      "forward_return": 3.0159
     },
     {
       "ticker": "NX",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 44.6,
-      "forward_return": -0.1775
+      "forward_return": -0.1771
     },
     {
       "ticker": "CRVL",
       "backtest_year": "2023",
       "current_year": "2026",
       "historical_score": 42.2,
-      "forward_return": 0.9199
+      "forward_return": 0.9137
     },
     {
       "ticker": "RGR",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 41.3,
-      "forward_return": 0.1139
+      "forward_return": 0.148
     },
     {
       "ticker": "ALG",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 40.2,
-      "forward_return": 0.07
+      "forward_return": 0.0968
+    },
+    {
+      "ticker": "ROAD",
+      "backtest_year": "2022",
+      "current_year": "2026",
+      "historical_score": 39.7,
+      "forward_return": 1.8273
     },
     {
       "ticker": "GENC",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 39.2,
-      "forward_return": 0.695
+      "forward_return": 0.6832
     },
     {
       "ticker": "HURC",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 37.4,
-      "forward_return": -0.2287
+      "forward_return": -0.2358
     },
     {
       "ticker": "FIZZ",
       "backtest_year": "2023",
       "current_year": "2026",
       "historical_score": 37.0,
-      "forward_return": -0.0031
+      "forward_return": -0.0018
     },
     {
       "ticker": "WERN",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 36.9,
-      "forward_return": -0.2891
+      "forward_return": -0.2907
     },
     {
       "ticker": "STRA",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 35.6,
-      "forward_return": -0.2432
+      "forward_return": -0.2594
     },
     {
       "ticker": "BOOT",
       "backtest_year": "2023",
       "current_year": "2026",
       "historical_score": 34.3,
-      "forward_return": 1.2183
+      "forward_return": 1.2233
     },
     {
       "ticker": "FELE",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 32.9,
-      "forward_return": 0.3123
+      "forward_return": 0.3217
     },
     {
       "ticker": "CVCO",
       "backtest_year": "2023",
       "current_year": "2026",
       "historical_score": 32.7,
-      "forward_return": 2.0877
+      "forward_return": 2.0895
     },
     {
       "ticker": "LAKE",
       "backtest_year": "2023",
       "current_year": "2026",
       "historical_score": 31.4,
-      "forward_return": -0.2106
+      "forward_return": -0.2098
     },
     {
       "ticker": "HELE",
       "backtest_year": "2023",
       "current_year": "2026",
       "historical_score": 29.5,
-      "forward_return": -0.6745
+      "forward_return": -0.6773
     },
     {
       "ticker": "FUL",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 29.2,
-      "forward_return": -0.2518
+      "forward_return": -0.259
     },
     {
       "ticker": "MLAB",
       "backtest_year": "2023",
       "current_year": "2026",
       "historical_score": 26.2,
-      "forward_return": -0.1255
+      "forward_return": -0.1269
     },
     {
       "ticker": "IIIN",
       "backtest_year": "2023",
       "current_year": "2026",
       "historical_score": 24.9,
-      "forward_return": 0.164
+      "forward_return": 0.1649
     },
     {
       "ticker": "OMCL",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 23.7,
-      "forward_return": -0.3233
+      "forward_return": -0.3225
     },
     {
       "ticker": "CENT",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 23.3,
-      "forward_return": 0.1991
+      "forward_return": 0.2039
     },
     {
       "ticker": "PLXS",
       "backtest_year": "2023",
       "current_year": "2026",
       "historical_score": 22.3,
-      "forward_return": 0.9693
+      "forward_return": 0.9521
     },
     {
       "ticker": "MATW",
       "backtest_year": "2022",
       "current_year": "2026",
       "historical_score": 7.7,
-      "forward_return": -0.3206
+      "forward_return": -0.335
     }
   ]
 }
